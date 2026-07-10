@@ -1207,20 +1207,20 @@
     }
 
     /* ============================================================
-       PANGEA8 STYLE  ·  dark neon-mint brand layer (final)
+       FLARESTAMINA STYLE  ·  dark neon-mint brand layer (final)
        ============================================================ */
     :root, body.neon-theme{
       --bg-gradient: radial-gradient(62% 52% at 50% 0%, rgba(40,150,108,.14), transparent 70%), #060A09;
-      --card-bg:#0b1512; --surface-2:rgba(255,255,255,.04); --surface-3:rgba(255,255,255,.08); --seg-active:rgba(52,224,161,.16);
-      --accent:#34E0A1; --accent-press:#5cefbb; --accent2:#22D3EE; --accent-soft:rgba(52,224,161,.14); --on-accent:#04140e;
+      --card-bg:#0b1512; --surface-2:rgba(255,255,255,.04); --surface-3:rgba(255,255,255,.08); --seg-active:rgba(215,25,33,.16);
+      --accent:#D71921; --accent-press:#e8434f; --accent2:#22D3EE; --accent-soft:rgba(215,25,33,.14); --on-accent:#04140e;
       --text-main:#e7f2ee; --text-muted:#8fa9a0;
       --border-soft:rgba(56,222,158,.16); --hairline:rgba(56,222,158,.10);
-      --ok:#34E0A1; --ok-bg:rgba(52,224,161,.14); --gridline:rgba(56,222,158,.05);
+      --ok:#22C55E; --ok-bg:rgba(34,197,94,.14); --gridline:rgba(56,222,158,.05);
       --shadow-card:0 2px 14px rgba(0,0,0,.5), 0 20px 48px -20px rgba(0,0,0,.65);
       --shadow-pop:0 30px 70px -16px rgba(0,0,0,.78);
     }
     body.light-theme{
-      --bg-gradient: radial-gradient(60% 48% at 50% 0%, rgba(52,224,161,.12), transparent 70%), #f3faf7;
+      --bg-gradient: radial-gradient(60% 48% at 50% 0%, rgba(215,25,33,.12), transparent 70%), #f3faf7;
       --card-bg:#ffffff; --surface-2:rgba(8,40,30,.05); --surface-3:rgba(8,40,30,.09); --seg-active:#ffffff;
       --accent:#0fae74; --accent-press:#0c9463; --accent2:#0891b2; --accent-soft:rgba(15,174,116,.12); --on-accent:#ffffff;
       --text-main:#0c1f1a; --text-muted:#5a7068;
@@ -1231,11 +1231,11 @@
     }
     body.dark-theme{
       --bg-gradient: radial-gradient(62% 52% at 50% 0%, rgba(40,150,108,.12), transparent 70%), #04100c;
-      --card-bg:#07120f; --surface-2:rgba(255,255,255,.035); --surface-3:rgba(255,255,255,.07); --seg-active:rgba(52,224,161,.16);
-      --accent:#34E0A1; --accent-press:#5cefbb; --accent2:#22D3EE; --accent-soft:rgba(52,224,161,.14); --on-accent:#04140e;
+      --card-bg:#07120f; --surface-2:rgba(255,255,255,.035); --surface-3:rgba(255,255,255,.07); --seg-active:rgba(215,25,33,.16);
+      --accent:#D71921; --accent-press:#e8434f; --accent2:#22D3EE; --accent-soft:rgba(215,25,33,.14); --on-accent:#04140e;
       --text-main:#e7f2ee; --text-muted:#8fa9a0;
       --border-soft:rgba(56,222,158,.14); --hairline:rgba(56,222,158,.09);
-      --ok:#34E0A1; --ok-bg:rgba(52,224,161,.14); --gridline:rgba(56,222,158,.045);
+      --ok:#22C55E; --ok-bg:rgba(34,197,94,.14); --gridline:rgba(56,222,158,.045);
       --shadow-card:0 2px 14px rgba(0,0,0,.55), 0 20px 48px -20px rgba(0,0,0,.7);
       --shadow-pop:0 30px 72px -16px rgba(0,0,0,.82);
     }
@@ -1258,7 +1258,7 @@
 
     .container{ position:relative; z-index:1; background:var(--card-bg); border:1px solid var(--border-soft); border-radius:24px; box-shadow:var(--shadow-card); padding:0; }
     .inner{
-      background: radial-gradient(74% 86% at 50% -10%, rgba(52,224,161,.10), transparent 60%), var(--card-bg);
+      background: radial-gradient(74% 86% at 50% -10%, rgba(215,25,33,.10), transparent 60%), var(--card-bg);
       border-radius:24px; padding:30px 26px 26px;
     }
     @media (min-width:768px){ .inner{ padding:38px 42px 32px; } }
@@ -1266,7 +1266,7 @@
     .pg8-logo{ display:flex; justify-content:center; margin:2px auto 14px; }
     .pg8-logo svg{ width:56px; height:56px; overflow:visible; }
     .pg8-spark{ transform-box:view-box; transform-origin:100px 100px; animation:pg8spin 9s linear infinite; }
-    .pg8-logo line{ stroke:var(--accent); stroke-width:15; stroke-linecap:round; filter:drop-shadow(0 0 5px rgba(52,224,161,.55)) drop-shadow(0 0 12px rgba(52,224,161,.3)); }
+    .pg8-logo line{ stroke:var(--accent); stroke-width:15; stroke-linecap:round; filter:drop-shadow(0 0 5px rgba(215,25,33,.55)) drop-shadow(0 0 12px rgba(215,25,33,.3)); }
     @keyframes pg8spin{ to{ transform:rotate(360deg); } }
     @media (prefers-reduced-motion:reduce){ .pg8-spark{ animation:none; } }
 
@@ -1287,7 +1287,7 @@
     .name-wrapper .ny-icon{ display:none; }
 
     .btn .emoji-sticker{ display:none; }
-    .btn-primary{ background:linear-gradient(120deg, var(--accent), var(--accent2)); color:var(--on-accent); font-weight:600; box-shadow:0 10px 26px -10px rgba(52,224,161,.55); }
+    .btn-primary{ background:linear-gradient(120deg, var(--accent), var(--accent2)); color:var(--on-accent); font-weight:600; box-shadow:0 10px 26px -10px rgba(215,25,33,.55); }
     .btn-primary:hover{ filter:brightness(1.05); }
     .btn-secondary{ background:var(--surface-2); color:var(--accent); border:1px solid var(--border-soft); box-shadow:none; }
     .btn-secondary:hover{ background:var(--surface-3); filter:none; }
@@ -1304,7 +1304,7 @@
     .autosave.saved .as-dot{ background:var(--accent); box-shadow:0 0 8px var(--accent); }
 
     #essaysList .essay-card{ background:var(--card-bg); border:1px solid var(--border-soft); box-shadow:var(--shadow-card); }
-    #essaysList .essay-card:hover{ border-color:var(--accent); box-shadow:0 18px 40px -16px rgba(52,224,161,.4); }
+    #essaysList .essay-card:hover{ border-color:var(--accent); box-shadow:0 18px 40px -16px rgba(215,25,33,.4); }
     #essaysList .essay-card::before{ display:block; background:linear-gradient(90deg, var(--accent), var(--accent2)); opacity:.7; }
     #essaysList .essay-card::after{ content:"Submitted"; background:var(--surface-2); border:1px solid var(--border-soft); color:var(--text-muted); }
     #essaysList .essay-card:has(.ai-feedback:not(.hidden))::after{ content:"AI Checked"; background:var(--accent-soft); color:var(--accent); border-color:var(--border-soft); }
@@ -1334,22 +1334,22 @@
   </style>
 </head>
 <body class="neon-theme">
-<!-- pangea8 loader -->
-<div id="pg-loader" role="status" aria-label="Loading pangea8"><svg viewBox="0 0 200 200" aria-hidden="true"><g class="pg-spark"><line class="pg-ray" style="--i:0" x1="130" y1="100" x2="178" y2="100"/><line class="pg-ray" style="--i:1" x1="121.2" y1="121.2" x2="155.2" y2="155.2"/><line class="pg-ray" style="--i:2" x1="100" y1="130" x2="100" y2="178"/><line class="pg-ray" style="--i:3" x1="78.8" y1="121.2" x2="44.8" y2="155.2"/><line class="pg-ray" style="--i:4" x1="70" y1="100" x2="22" y2="100"/><line class="pg-ray" style="--i:5" x1="78.8" y1="78.8" x2="44.8" y2="44.8"/><line class="pg-ray" style="--i:6" x1="100" y1="70" x2="100" y2="22"/><line class="pg-ray" style="--i:7" x1="121.2" y1="78.8" x2="155.2" y2="44.8"/></g></svg><div class="pg-word">pangea<b>8</b></div></div>
+<!-- Flarestamina loader -->
+<div id="pg-loader" role="status" aria-label="Loading Flarestamina"><svg viewBox="0 0 200 200" aria-hidden="true"><g class="pg-spark"><line class="pg-ray" style="--i:0" x1="100" y1="82.5" x2="100" y2="26.5"/><line class="pg-ray" style="--i:1" x1="117.5" y1="100" x2="166.5" y2="100"/><line class="pg-ray" style="--i:2" x1="100" y1="117.5" x2="100" y2="149"/><line class="pg-ray" style="--i:3" x1="82.5" y1="100" x2="44" y2="100"/></g></svg><div class="pg-word"><b>FLARE</b>STAMINA</div></div>
 <style>
 #pg-loader{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;align-content:center;gap:22px;background:var(--bg,#fff);transition:opacity .5s ease,visibility .5s ease}
 #pg-loader.pg-hide{opacity:0;visibility:hidden;pointer-events:none}
 #pg-loader svg{width:96px;height:96px;overflow:visible}
 #pg-loader .pg-spark{transform-box:view-box;transform-origin:100px 100px;animation:pgLspin 2.4s linear infinite}
-#pg-loader .pg-ray{stroke:#34E0A1;stroke-width:13;stroke-linecap:round;filter:drop-shadow(0 0 3px rgba(52,224,161,.55)) drop-shadow(0 0 9px rgba(52,224,161,.3));transform-box:view-box;transform-origin:100px 100px;animation:pgLtw 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * -0.3s)}
+#pg-loader .pg-ray{stroke:#FF5A1F;stroke-width:13;stroke-linecap:round;filter:drop-shadow(0 0 3px rgba(255,90,31,.55)) drop-shadow(0 0 9px rgba(255,90,31,.3));transform-box:view-box;transform-origin:100px 100px;animation:pgLtw 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * -0.3s)}
 #pg-loader .pg-word{font-family:'Inter',system-ui,-apple-system,sans-serif;font-weight:600;font-size:19px;letter-spacing:.5px;color:var(--text-primary,#1a1a1a)}
-#pg-loader .pg-word b{color:#15c98c}
+#pg-loader .pg-word b{color:#FF5A1F}
 @keyframes pgLspin{to{transform:rotate(360deg)}}
-@keyframes pgLtw{0%,100%{transform:scale(.74);stroke:#2bd49a;filter:drop-shadow(0 0 3px rgba(52,224,161,.55)) drop-shadow(0 0 9px rgba(52,224,161,.3))}50%{transform:scale(1);stroke:#34E0A1;filter:drop-shadow(0 0 5px #34E0A1) drop-shadow(0 0 14px rgba(52,224,161,.5))}}
+@keyframes pgLtw{0%,100%{transform:scale(.74);stroke:#FF5A1F;filter:drop-shadow(0 0 3px rgba(255,90,31,.55)) drop-shadow(0 0 9px rgba(255,90,31,.3))}50%{transform:scale(1);stroke:#FF5A1F;filter:drop-shadow(0 0 5px #FF5A1F) drop-shadow(0 0 14px rgba(255,90,31,.5))}}
 @media(prefers-reduced-motion:reduce){#pg-loader .pg-spark,#pg-loader .pg-ray{animation:none}#pg-loader .pg-ray{transform:scale(.92)}}
 </style>
 <script>(function(){var el=document.getElementById('pg-loader');if(!el)return;var t=Date.now(),M=600,h=0;function hide(){if(h)return;h=1;var w=Math.max(0,M-(Date.now()-t));setTimeout(function(){el.classList.add('pg-hide');setTimeout(function(){el.style.display='none'},500)},w)}if(document.readyState==='complete')hide();else window.addEventListener('load',hide);setTimeout(hide,8000);window.pangeaLoader={show:function(){h=0;el.style.display='grid';el.style.visibility='visible';el.classList.remove('pg-hide');t=Date.now()},hide:hide}})();</script>
-<!-- /pangea8 loader -->
+<!-- /Flarestamina loader -->
 
   <div class="container">
     <div id="essaySection" class="inner">
@@ -1384,7 +1384,7 @@
         <div class="studio-words" id="studioWords">
           <svg class="sw-ring" viewBox="0 0 36 36" aria-hidden="true">
             <defs><linearGradient id="swGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#34E0A1"/><stop offset="1" stop-color="#22D3EE"/>
+              <stop offset="0" stop-color="#D71921"/><stop offset="1" stop-color="#22D3EE"/>
             </linearGradient></defs>
             <circle class="sw-track" cx="18" cy="18" r="15.5"/>
             <circle class="sw-fill" id="swFill" cx="18" cy="18" r="15.5"/>
