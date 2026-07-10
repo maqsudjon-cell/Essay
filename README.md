@@ -5,7 +5,7 @@ print essays; teachers leave feedback with a secret key; and **PangeyaAI** — a
 AI assistant — helps with structure, samples and band‑level feedback.
 
 > Single‑file app (`index.html`). No build step. Hosted on GitHub Pages, data in
-> Firebase Firestore. Styled in the **pangea8** brand language (dark neon‑mint, Space Grotesk, animated spark).
+> Firebase Firestore. Styled in the **Flarestamina** brand language (dark neon‑mint, Space Grotesk, animated spark).
 
 ---
 
@@ -34,7 +34,7 @@ AI assistant — helps with structure, samples and band‑level feedback.
 - Enter the secret teacher key to unlock editing, highlighting, underlining, strike‑through and feedback.
 
 ### 🎨 Themes & extras
-- **Mint / Light / Black** themes (pangea8 dark-mint by default).
+- **Mint / Light / Black** themes (Flarestamina dark-mint by default).
 - Export any essay to **PDF** (jsPDF).
 - Glassmorphic, animated, mobile‑friendly UI.
 
